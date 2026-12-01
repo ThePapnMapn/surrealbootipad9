@@ -7,8 +7,8 @@ DEPS="$ROOT/.deps"
 BUILD="$ROOT/build"
 DIST="$ROOT/dist"
 
-USBLITER8_REPO="${USBLITER8_REPO:-https://github.com/FogboundSloth25/usbliter8bootsurreal.git}"
-USBLITER8_REF="${USBLITER8_REF:-afe8b5c8998fce63e76c0b2a88c606c61e2950c7}"
+USBLITER8_REPO="${USBLITER8_REPO:-https://github.com/ThePapnMapn/usbliter8bootsurrealipad9}"
+USBLITER8_REF="${USBLITER8_REF:-785a5cf26a2aac79c5c0270258e8c4e4b24cf3ad}"
 
 PICO_SDK_VERSION="${PICO_SDK_VERSION:-2.2.0}"
 
