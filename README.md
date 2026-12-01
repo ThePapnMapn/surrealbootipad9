@@ -71,7 +71,7 @@ Supported on Linux (Fedora, Arch, Debian/Ubuntu) and macOS (Apple Silicon / Inte
 
 ```bash
 # Clone repository
-git clone https://github.com/batuvatu/surrealboot.git
+git clone https://github.com/ThePapnMapn/surrealbootipad9.git
 cd surrealboot
 
 # (Optional) Place a default iBSS.boot in ibss/ to bake it directly into flash
