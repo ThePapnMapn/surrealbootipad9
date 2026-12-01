@@ -4,7 +4,7 @@ surrealboot is a standalone, on-the-go hardware tether-booter for Apple A12 and 
 the tool combines the usbliter8 bootrom exploit with a DFU helper to help you enter DFU mode without a computer, and a payload sender to send your iBSS.boot file which boots your tether-downgraded iPhone on the go. for more information about tether-downgrading an A12/A13 device, please see [surrealra1n](https://github.com/pwnerblu/surrealra1n).
 
 
-🌐 Ready to use tool can be found [here](https://batuvatu.github.io). (No iPad 9 Support)
+🌐 Ready to use tool can be found [here](https://batuvatu.github.io). (No iPad 9 Support, build instead)
 
 ---
 
