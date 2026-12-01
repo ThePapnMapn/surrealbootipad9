@@ -1,4 +1,4 @@
-# surrealboot
+# surrealboot (added iPad 9 Support)
 surrealboot is a standalone, on-the-go hardware tether-booter for Apple A12 and A13 devices powered by Raspberry Pi RP2350 microcontrollers.
 
 the tool combines the usbliter8 bootrom exploit with a DFU helper to help you enter DFU mode without a computer, and a payload sender to send your iBSS.boot file which boots your tether-downgraded iPhone on the go. for more information about tether-downgrading an A12/A13 device, please see [surrealra1n](https://github.com/pwnerblu/surrealra1n).
