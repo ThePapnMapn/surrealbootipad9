@@ -759,6 +759,10 @@ cp "$ROOT/serial_flasher.c" \
 cp "$ROOT/serial_flasher.h" \
     "$SRC/serial_flasher.h"
 
+# Use the T8030 shellcode extracted from the known-working USBLiter8 UF2.
+cp "$ROOT/resources/shellcode_t8030.h" \
+    "$SRC/resources/shellcode_t8030.h"
+
 # ============================================================
 # Patch LED states
 # ============================================================
